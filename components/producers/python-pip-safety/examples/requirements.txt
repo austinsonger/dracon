@@ -1,6 +1,6 @@
 # THIS IS INTENTIONALLY VULNERABLE
 # ALL of the below dependencies have CVEs associated with them.
-Django==1.11.29
+Django==4.2.26
 requests==2.20.0
 numpy==1.16.0
 pandas==0.23.4
